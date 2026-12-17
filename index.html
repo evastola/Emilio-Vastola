@@ -340,7 +340,19 @@ section{padding:60px 0}
 .oe p{margin:0 0 13px;max-width:720px;font-size:16px}.oe b{font-weight:600}.ph0{font-style:italic;color:var(--sl)}
 .n3 .lgt{--h:24px}
 @media (max-width:720px){.ost{display:none}.odots{display:flex}.oe{display:none;grid-template-columns:minmax(0,1fr)}.oe.on{display:block}.oe .oh{margin-bottom:14px}.odet{display:block}.octl{margin-top:0}}
+section{padding:64px 0}.cx{padding:40px 0 10px}.pf{padding:28px 0 40px}.hx-top{padding:8px 0 16px}
+.ch2{padding:44px;margin-top:28px}.n3{padding:44px;margin-top:28px}.ps2{margin-top:36px}.bb{margin-top:44px;padding-top:28px}.rsv{padding:60px 0}.ft{padding:56px 0 24px}
+.car{background:var(--pale);padding:52px 0 44px}
+.odet{overflow:hidden;transition:height .5s}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;margin-top:34px;align-items:start}
+.pair .mor.free{margin:0;max-width:none}.pair .mh{min-height:52px;align-items:center;margin-bottom:6px}
+.pair .gcol .ctl{margin-top:4px}.pair .stp{margin-top:10px}.pair .cap{min-height:96px;font-size:14px}
+#ms .note{font-size:20px}#ms .pct{font-size:17px}
+.pj.w5{grid-column:span 5}.pj.w6{grid-column:span 6}.pj.w7{grid-column:span 7}
+@media (max-width:900px){section{padding:48px 0}.car{padding:40px 0 34px}.ch2,.n3{padding:28px 20px}.pair{grid-template-columns:minmax(0,1fr);gap:28px}.pj,.pj.w5,.pj.w6,.pj.w7,.pj.az{grid-column:1/-1}}
+.hx h1.motto{font-size:clamp(44px,6.8vw,102px)}.pf b{font-size:clamp(32px,4.2vw,56px);white-space:nowrap}.pf{gap:28px}.pf>div{padding-top:14px}
 </style>
+
 
 </head>
 <body>
@@ -360,13 +372,9 @@ section{padding:60px 0}
 <h1 class="motto">Learn.<br>Adapt.<br><em>Evolve.</em></h1>
 <p class="pos">Where strategy meets how work actually gets done.</p>
 <p class="sub">I turn fragmented information into structure, clarity, and execution, and I build the operating models that keep it that way.</p>
-<div class="ct"><a class="pill" href="#experience">See the proven work</a><a class="ghost" href="#work">Selected work</a></div></div>
+<div class="ct"><a class="pill" href="#career">Explore my career</a><a class="ghost" href="#work">Selected work</a></div></div>
 <aside class="mec"><span class="me" role="img" aria-label="Portrait of Emilio Vastola"></span><b>Emilio Vastola</b><span class="m">Raleigh, North Carolina</span><p>Open to full-time leadership roles, fractional and project work, and Studio commissions.</p><ul class="cl"><li><a href="mailto:evastola@gmail.com">evastola@gmail.com</a></li><li><a href="tel:+16097210109">1-609-721-0109</a></li><li><a href="https://www.linkedin.com/in/emilio-vastola" target="_blank" rel="noopener">www.linkedin.com/in/emilio-vastola</a></li></ul><a class="pill" href="#ways">Ways to work together</a></aside>
 </div>
-<div class="stg" id="stg"><canvas id="hc" role="img" aria-label="An animated 360-degree globe. Fragmented signals and platforms connect into context, are prioritized, aligned to execution, and measured, resolving into one operating view. The five stages are described below."></canvas></div>
-<div class="ctl"><button class="gb" id="pp">Pause</button><button class="gb" id="rp">Replay</button></div>
-<div class="stp" id="stp" role="group" aria-label="Stages of the transformation"></div>
-<p class="cap" id="cap" aria-live="polite"></p>
 </div>
 <div class="pf">
 <div class="rv"><b>30% → 80%+</b><span>Salesforce adoption across approximately 1,800 users, through continuous PMO and Business Operations improvements</span></div>
@@ -376,11 +384,22 @@ section{padding:60px 0}
 </div>
 
 
-<section class="cx" id="complexity"><div class="w"><div class="k">The complexity I help solve</div><div class="cxg"><p><b>Fragmented systems and data</b>People work around tools that don’t connect.</p><p><b>Unclear ownership</b>Handoffs break and nobody owns the gap.</p><p><b>Competing priorities</b>Everything is urgent and nothing is ranked.</p><p><b>AI without a plan</b>Interest is high. A ranked list of where it pays off is missing.</p></div></div></section>
+<section class="car" id="career"><div class="w"><div class="k">Career evolution</div>
+<h2 style="margin-top:10px;max-width:760px">From implementation to operations leadership</h2>
+<div class="abt"><p>I work where the problem doesn’t fit neatly inside one department, and I like building the structure that lets other people do their best work.</p></div>
+<div class="orb" id="orb">
+<div class="ost" id="ost" role="group" aria-roledescription="carousel" aria-label="Career orbit. Drag, use the arrow keys, or use the buttons to move between roles." tabindex="0"><svg class="opath" id="opath" viewBox="0 0 1000 330" aria-hidden="true"><ellipse cx="500" cy="160" rx="400" ry="90"/></svg><div id="onodes"></div></div>
+<div class="octl"><button class="gb" id="oprev" aria-label="Previous role">←</button><button class="gb" id="opp">Play</button><button class="gb" id="onext" aria-label="Next role">→</button><span class="oprog" aria-hidden="true"><i id="opg"></i></span><span class="ocnt" id="ocnt" aria-live="off"></span></div>
+<div class="odots" id="odots" role="group" aria-label="Choose a role"></div>
+<div class="odet" id="odet"></div>
+</div>
+</div></section>
+
+<section class="cx" id="complexity"><div class="w"><div class="k">The complexity I help solve</div><p class="m" style="margin:8px 0 0;max-width:640px">Every chapter above started the same way: one of these, hiding the real problem.</p><div class="cxg"><p><b>Fragmented systems and data</b>People work around tools that don’t connect.</p><p><b>Unclear ownership</b>Handoffs break and nobody owns the gap.</p><p><b>Competing priorities</b>Everything is urgent and nothing is ranked.</p><p><b>AI without a plan</b>Interest is high. A ranked list of where it pays off is missing.</p></div></div></section>
 <section id="experience"><div class="w">
 <div class="k">Delivered work</div>
 <h2 style="margin-top:10px;max-width:760px">Proven in enterprise environments</h2>
-<p class="m" style="max-width:560px;font-size:18px">Three transformations, each told the way it unfolded.</p>
+<p class="m" style="max-width:560px;font-size:18px">The same approach in practice: how diagnosing the real problem and building structure played out at State Street and Nutanix.</p>
 
 <div style="margin-top:56px" class="rv">
 <span class="lg lgS lgt" role="img" aria-label="State Street logo"></span><div class="k">State Street · Senior Program Manager, PMO, then VP (Director level) Business Ops &amp; Sales Systems Enablement</div>
@@ -395,7 +414,11 @@ section{padding:60px 0}
 <svg id="jc" viewBox="0 0 520 230" role="img" aria-label="Adoption rises from about 30% to over 80% across the PMO groundwork phase and the business operations leadership phase"><rect class="b1" x="20" y="20" width="210" height="170" rx="12"/><rect class="b2" x="230" y="20" width="270" height="170" rx="12"/><text x="32" y="40">PMO groundwork</text><text x="242" y="40">Business Operations leadership</text><text x="32" y="212">About 30% adoption</text><text x="500" y="212" text-anchor="end">80%+ across ~1,800 users</text><path id="jp" d="M40 170C120 168 190 150 250 120S390 60 480 52"/></svg>
 <input type="range" id="jr" min="0" max="100" value="0" aria-label="Move through the transformation"><div class="ctl" style="margin-top:4px"><button class="gb" id="jpp">Pause</button><button class="gb" id="jrp">Replay</button></div><div class="ro" id="ro" aria-live="polite"></div>
 <p class="cn">Endpoints are measured; the path between them is illustrative. A secondary indicator: valid pipeline opportunities in CRM reporting rose about 30% across these initiatives, with many factors contributing.</p></div>
-</div><div class="mor free"><div class="mh"><div><h4 style="margin:0">From stitched-together tools to one connected environment</h4></div><div class="tg" role="group" aria-label="Before or after"><button aria-pressed="true" data-m="0">Before</button><button aria-pressed="false" data-m="1">After</button></div></div><svg id="ms" viewBox="0 0 1000 380" role="img" aria-label="Platforms scattered with manual handoffs become a connected environment with Salesforce as the hub"></svg><p class="cn">Platforms shown are those in the State Street story. Illustrative arrangement.</p></div>
+</div><div class="pair"><div class="gcol"><div class="mh"><h4 style="margin:0">One connected operating view</h4></div><div class="stg" id="stg"><canvas id="hc" role="img" aria-label="An animated 360-degree globe. Fragmented signals and platforms connect into context, are prioritized, aligned to execution, and measured, resolving into one operating view. The five stages are described below."></canvas></div>
+<div class="ctl"><button class="gb" id="pp">Pause</button><button class="gb" id="rp">Replay</button></div>
+<div class="stp" id="stp" role="group" aria-label="Stages of the transformation"></div>
+<p class="cap" id="cap" aria-live="polite"></p>
+</div><div class="mor free"><div class="mh"><div><h4 style="margin:0">From stitched-together tools to one connected environment</h4></div><div class="tg" role="group" aria-label="Before or after"><button aria-pressed="true" data-m="0">Before</button><button aria-pressed="false" data-m="1">After</button></div></div><svg id="ms" viewBox="0 0 600 470" role="img" aria-label="Platforms scattered with manual handoffs become a connected environment with Salesforce as the hub"></svg><p class="cn">Platforms shown are those in the State Street story. Illustrative arrangement.</p></div></div>
 </div>
 
 <div class="ch2 rv" id="c2">
@@ -405,8 +428,8 @@ section{padding:60px 0}
 <div class="mx">
 <div><b>3 → 10+</b><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Across North America, EMEA, and APAC, with 24/7 coverage and five promotions</small></div>
 <div><b>~70% fewer</b><div class="br"></div><div class="br a"></div><small>Support cases, through a super-user network, self-service tools, and on-demand learning</small></div>
-<div><b>Weeks → days</b><small style="margin-top:22px">RFP and due diligence turnaround, 100% on time, with a client portal built with the Systems team</small></div>
-</div><p class="m" style="margin:34px 0 0;font-size:15px;max-width:880px;color:#B9C1CA">Also: newsletter open rates from under 10% to over 75% · Salesforce integrations with Seismic, Marketo, and BoardEx · automated account plans and QBRs · Next Best Action and Microsoft Copilot · the Charles River integration after an acquisition · customer sentiment reporting across roughly 8,000 to 9,000 client and prospect records.</p><div class="val"><b>~$1M</b><div><div class="k" style="color:var(--bl)">A separate value story</div><p>Roughly $1M in OpEx savings that could be repurposed toward the applications and tools the field needed to work more efficiently.</p></div></div></div>
+<div><b>&lt;10% → 75%+</b><small style="margin-top:22px">Newsletter open rates, after building one team brand and voice for the platform’s users</small></div>
+</div><p class="m" style="margin:34px 0 0;font-size:15px;max-width:880px;color:#B9C1CA">Also: Salesforce integrations with Seismic, Marketo, and BoardEx · automated account plans and QBRs · Next Best Action and Microsoft Copilot · the Charles River integration after an acquisition · customer sentiment reporting across roughly 8,000 to 9,000 client and prospect records.</p><div class="val"><b>~$1M</b><div><div class="k" style="color:var(--bl)">A separate value story</div><p>Roughly $1M in OpEx savings that could be repurposed toward the applications and tools the field needed to work more efficiently.</p></div></div></div>
 
 <div class="n3 rv"><span class="lg lgN lgt" role="img" aria-label="Nutanix logo"></span><div class="k">Nutanix · Senior Staff Program Manager · 2025</div>
 <h3 style="font-size:clamp(30px,3.6vw,46px);line-height:1.05;max-width:760px;margin-top:10px">Three connected initiatives, one governed capacity model</h3><div class="lgrow" data-l="Kantata,Planhat"></div><div class="card mor" style="margin-top:22px"><div class="mh"><div><h4 style="margin:0">Demand, capacity, governance, partners, delivery</h4></div><div class="tg" role="group" aria-label="Before or after"><button aria-pressed="true" data-f="0">Before</button><button aria-pressed="false" data-f="1">After</button></div></div><svg class="fl b" id="nf" viewBox="0 0 1000 290" role="img" aria-label="Work items move through demand intake, capacity and scheduling, governance, partner involvement, and delivery"></svg><p class="cn" id="rst"></p>
@@ -421,18 +444,10 @@ section{padding:60px 0}
 <p class="cn">Intake decides what enters delivery. The office decides what change gets priority. Intelligence shows where risk is building.</p></div>
 </div></section>
 
-<section class="ld" id="lead"><div class="w">
-<div class="k" style="color:var(--bl)">How I lead &amp; operate</div>
-<h2 style="margin:10px 0 40px;max-width:780px">Four principles behind the work.</h2>
-<div class="pr4">
-<article><span class="nm">01</span><h3>Master the fundamentals. Adapt to reality.</h3><div class="srr"><span>Shu<small>Learn and master the foundations</small></span><span>Ha<small>Adapt and challenge the approach</small></span><span>Ri<small>Evolve beyond the constraints</small></span></div><p>Shu-Ha-Ri and Bruce Lee’s “Be Water” are separate but complementary influences. I understand the rules, people, processes, systems, and business context before changing them. Then I hold my purpose while adapting fluidly to changing conditions.</p></article>
-<article><span class="nm">02</span><h3>Enable people. Don’t control them.</h3><p>Operations is not bureaucracy or control. It is the systems, structure, information, clarity, and support that help people do their best work.</p><blockquote>“When the best leader’s work is done, the people say, ‘We did it ourselves.’”<cite>Inspired by Lao Tzu, Tao Te Ching, Chapter 17. A paraphrase, not an exact translation.</cite></blockquote></article>
-<article><span class="nm">03</span><h3>Challenge assumptions. Make better decisions.</h3><p>I don’t automatically agree with the most senior person in the room. Good leadership means weighing evidence, pressure-testing assumptions, and presenting clear alternatives with the risk and reward of each.</p><blockquote>“I don’t challenge decisions to win an argument. I challenge assumptions to help the business make a better decision.”</blockquote></article>
-<article class="it"><span class="nm">04</span><h3>Ritirati. Ricostruisci. Evolviti.</h3><p class="en">Retreat. Rebuild. Evolve.</p><p>At State Street it meant removing unnecessary complexity in Salesforce, rebuilding workflows and governance around how people actually work, and continuing to evolve the platform. It is personal too: keep learning, build new capabilities, and evolve how I contribute.</p></article>
-</div></div></section>
 <section id="work" style="background:var(--white);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)"><div class="w">
 <div class="k">Independent strategic work</div>
 <h2 style="margin-top:10px">Selected work, by challenge</h2>
+<p class="m" style="max-width:640px;font-size:18px;margin:6px 0 0">Beyond delivered work, this is how I apply the same thinking to businesses I have not worked in, and turn the ideas into something you can use.</p>
 <div class="ch" id="ch" role="group" aria-label="Filter by challenge"></div>
 <p class="note">Prepared independently from public information. Not client engagements, not commissioned by or affiliated with the companies named, and not implemented. Figures in the interactives are illustrative. Each project is one experience: read the brief, then explore the interactive.</p>
 <div class="pw" id="pl"></div>
@@ -465,16 +480,18 @@ section{padding:60px 0}
 <a class="art" href="https://www.linkedin.com/pulse/first-fix-rarely-final-how-we-iterated-toward-cutting-emilio-vastola-u8m6e/" target="_blank" rel="noopener"><h3>The First Fix Is Rarely the Final Fix.</h3><span>Demand intake ↗</span></a>
 </div></section>
 
+<section class="ld" id="lead"><div class="w">
+<div class="k" style="color:var(--bl)">How I lead &amp; operate</div>
+<h2 style="margin:10px 0 40px;max-width:780px">Four principles behind the work.</h2>
+<div class="pr4">
+<article><span class="nm">01</span><h3>Master the fundamentals. Adapt to reality.</h3><div class="srr"><span>Shu<small>Learn and master the foundations</small></span><span>Ha<small>Adapt and challenge the approach</small></span><span>Ri<small>Evolve beyond the constraints</small></span></div><p>Shu-Ha-Ri and Bruce Lee’s “Be Water” are separate but complementary influences. I understand the rules, people, processes, systems, and business context before changing them. Then I hold my purpose while adapting fluidly to changing conditions.</p></article>
+<article><span class="nm">02</span><h3>Enable people. Don’t control them.</h3><p>Operations is not bureaucracy or control. It is the systems, structure, information, clarity, and support that help people do their best work.</p><blockquote>“When the best leader’s work is done, the people say, ‘We did it ourselves.’”<cite>Inspired by Lao Tzu, Tao Te Ching, Chapter 17. A paraphrase, not an exact translation.</cite></blockquote></article>
+<article><span class="nm">03</span><h3>Challenge assumptions. Make better decisions.</h3><p>I don’t automatically agree with the most senior person in the room. Good leadership means weighing evidence, pressure-testing assumptions, and presenting clear alternatives with the risk and reward of each.</p><blockquote>“I don’t challenge decisions to win an argument. I challenge assumptions to help the business make a better decision.”</blockquote></article>
+<article class="it"><span class="nm">04</span><h3>Ritirati. Ricostruisci. Evolviti.</h3><p class="en">Retreat. Rebuild. Evolve.</p><p>At State Street it meant removing unnecessary complexity in Salesforce, rebuilding workflows and governance around how people actually work, and continuing to evolve the platform. It is personal too: keep learning, build new capabilities, and evolve how I contribute.</p></article>
+</div></div></section>
 <section id="about" style="background:var(--pale)"><div class="w">
 <div class="k">About</div>
-<h2 style="margin-top:10px;max-width:760px">From implementation to operations leadership</h2>
-<div class="abt"><p>I work where the problem doesn’t fit neatly inside one department, and I like building the structure that lets other people do their best work.</p></div>
-<div class="orb" id="orb">
-<div class="ost" id="ost" role="group" aria-roledescription="carousel" aria-label="Career orbit. Drag, use the arrow keys, or use the buttons to move between roles." tabindex="0"><svg class="opath" id="opath" viewBox="0 0 1000 330" aria-hidden="true"><ellipse cx="500" cy="160" rx="400" ry="90"/></svg><div id="onodes"></div></div>
-<div class="octl"><button class="gb" id="oprev" aria-label="Previous role">←</button><button class="gb" id="opp">Play</button><button class="gb" id="onext" aria-label="Next role">→</button><span class="oprog" aria-hidden="true"><i id="opg"></i></span><span class="ocnt" id="ocnt" aria-live="off"></span></div>
-<div class="odots" id="odots" role="group" aria-label="Choose a role"></div>
-<div class="odet" id="odet"></div>
-</div>
+<h2 style="margin-top:10px;max-width:760px">What I work with, and who I am beyond it.</h2>
 <div class="ps2"><div class="k">Platforms across my career</div><h4>Enterprise systems</h4><div class="lgrow" data-l="PFS,Salesforce,ServiceNow,Jira,Kantata,Planhat,Tableau,Seismic,Marketo,Office 365,Charles River"></div><h4>Financial data and institutional services</h4><div class="lgrow" data-l="Bloomberg,FactSet,Swift"></div><h4>AI tools</h4><div class="lgrow" data-l="Claude,ChatGPT,Copilot"></div><h4>Personal research and building</h4><div class="lgrow" data-l="TradingView,Supabase"></div></div>
 <div class="bb"><div class="k">Beyond the Boardroom</div>
 <div class="bg3"><div><h4>Iron &amp; Composure</h4><p>Strength training keeps me disciplined, focused, and steady. Progress comes through consistency, proper form, and knowing when to push, and when to recover.</p></div>
@@ -575,7 +592,7 @@ var MKI={6:1,10:2,14:3},LKS=[[1,5],[5,9],[9,13],[13,17],[17,1],[6,10,1],[10,14,1
 function initPts(n){PTS=[];seed=11;for(var i=0;i<n;i++){var y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),ph=i*2.399963;PTS.push({u:[r*sn(ph),y,-r*cs(ph)],a:[rnd()*2-1,rnd()*2-1,rnd()*2-1],s:.8+rnd()*1.4,c:i%3,d:rnd()})}
 GLY=[];for(i=0;i<34;i++)GLY.push({a:[rnd()*2-1,rnd()*2-1,rnd()*2-1],p:PTS[(i*37)%n],t:(i*7)%3?'0':'1',d:rnd()})}
 var COL=['#12A0D7','#292E34','#5C656F'];
-function layout(){var w=stg.clientWidth||1100;MB=w<720;VW=MB?600:1200;VH=MB?590:440;CX=MB?300:600;CY=MB?172:200;SR=MB?100:132;hh=MB?15:19;stg.style.aspectRatio=VW+'/'+VH;DPR=Math.min(window.devicePixelRatio||1,MB?1.5:2);cv.width=Math.round(w*DPR);cv.height=Math.round(w*VH/VW*DPR);SCL=cv.width/VW;ctx.font='600 13px Inter,system-ui,sans-serif';
+function layout(){var w=stg.clientWidth||1100;MB=w<720;VW=MB?600:1200;VH=MB?575:440;CX=MB?300:600;CY=MB?172:200;SR=MB?100:132;hh=MB?15:19;stg.style.aspectRatio=VW+'/'+VH;DPR=Math.min(window.devicePixelRatio||1,MB?1.5:2);cv.width=Math.round(w*DPR);cv.height=Math.round(w*VH/VW*DPR);SCL=cv.width/VW;ctx.font='600 13px Inter,system-ui,sans-serif';
 GLB=MB?[]:[[36,30,'left'],[VW-36,30,'right'],[36,262,'left']];var idx=[0,0,0],mx=16,rowY=0,lg=-1;
 CH.forEach(function(c){var l=LG[c.n];if(c.n=='ChatGPT'){c.w=hh+8+ctx.measureText('ChatGPT').width}else if(l){c.w=Math.min(l[1],4.4)*hh}else{c.w=ctx.measureText(c.n).width}c.h=hh;
 if(MB){if(c.g!=lg){lg=c.g;var ly=lg==0?384:rowY+40;GLB[lg]=[16,ly,'left'];rowY=ly+26;mx=16}else if(mx+c.w>VW-16){mx=16;rowY+=36}c.D=[mx+c.w/2,rowY];mx+=c.w+14}
@@ -591,7 +608,7 @@ else if(g==1){for(var j=0;j<4;j++){var hb=6+((j*5+k*7)%15);ctx.fillStyle='rgba(1
 else if(g==2){ctx.lineWidth=2.4;ctx.strokeStyle='#12A0D7';ctx.beginPath();var pp=k==2?[-22,-6,-11,-3,0,3,11,8,22,10]:[-22,8,-11,2,0,4,11,-4,22,-9];ctx.moveTo(pp[0],pp[1]);for(j=2;j<10;j+=2)ctx.lineTo(pp[j],pp[j+1]);ctx.stroke()}
 else if(g==3){ctx.fillStyle='rgba(41,46,52,.75)';rr(-22,-10,30,4,2);ctx.fill();ctx.fillStyle='rgba(92,101,111,.5)';rr(-22,-2,22,4,2);ctx.fill();rr(-22,6,26,4,2);ctx.fill();ctx.fillStyle='#12A0D7';ctx.beginPath();ctx.arc(19,-8,4,0,2*PI);ctx.fill()}
 else{ctx.lineWidth=1.5;ctx.strokeStyle='rgba(92,101,111,.65)';ctx.beginPath();ctx.moveTo(-18,6);ctx.lineTo(0,-6);ctx.lineTo(18,6);ctx.stroke();ctx.fillStyle='rgba(41,46,52,.8)';ctx.beginPath();ctx.arc(-18,6,4,0,2*PI);ctx.arc(0,-6,4,0,2*PI);ctx.fill();ctx.fillStyle='#12A0D7';ctx.beginPath();ctx.arc(18,6,4,0,2*PI);ctx.fill()}}
-var RINGS=[[1.18,1.25,0,.5],[1.28,1.05,1.0,-.38],[1.38,1.42,-.9,.3]],pulse=2,ss=-1,pl=!red,vis=true,t=red?16.5:0,lt=0,lp=-1,h2='';
+var RINGS=[[1.18,1.25,0,.5],[1.28,1.05,1.0,-.38],[1.38,1.42,-.9,.3]],pulse=2,ss=-1,pl=!red,vis=false,t=red?16.5:0,lt=0,lp=-1,h2='';
 function ringPt(r,tx,rz,a){var x=r*cs(a),z=r*sn(a),y1=-z*sn(tx),z1=z*cs(tx),x2=x*cs(rz)-y1*sn(rz),y2=x*sn(rz)+y1*cs(rz);return [x2,y2,z1]}
 function draw(t){var u0=UU(t),yaw=.3*t+MYW,c1=cs(yaw),s1=sn(yaw),c2=cs(PT0+MPT),s2=sn(PT0+MPT),i,j;
 var ringOp=ease((u0-1)/.8),hl=R(11,12.5,t)-R(17.5,18.5,t),mo=R(9.5,10.5,t)-R(17.5,18.2,t),fd=ease((u0-.7)/.9)*.5,gOp=R(14.5,15,t)-R(17.5,18.2,t),gP=R(14.5,16.5,t),fin=R(15,16,t)-R(17.5,18.2,t);
@@ -689,22 +706,23 @@ hub:'<g stroke="currentColor" stroke-width="2" fill="none"><path d="M120 48L40 1
 gate:'<g fill="currentColor"><path d="M8 20h36l12 28-12 28H8l12-28z" opacity=".35"/><path d="M52 20h36l12 28-12 28H52l12-28z" opacity=".5"/><path d="M96 20h36l12 28-12 28H96l12-28z" opacity=".7"/><path d="M140 20h36l12 28-12 28h-36l12-28z" opacity=".85"/><path d="M184 20h36l12 28-12 28h-36l12-28z"/></g>',
 step:'<g fill="currentColor"><rect x="10" y="64" width="50" height="26" opacity=".35"/><rect x="66" y="48" width="50" height="42" opacity=".55"/><rect x="122" y="30" width="50" height="60" opacity=".8"/><rect x="178" y="10" width="50" height="80"/></g>'};
 var P=[
-[0,'Collibra','Making an AI control plane easy to sell','An operating rhythm for a new AI go-to-market motion: reach AI buyers, make every launch sellable on day one, and own the lifecycle as pricing moves to usage.','https://collibra-gtm-pm-402gevv.gamma.site/',[['Collibra AI Control Plane','https://evastola.github.io/Collibra-AI-Control-Plane/']],'bow','s7 pl'],
-[1,'Toshiba','One operating system for a software portfolio','Intake and ranking, launch gates, and a P&L scorecard connecting five software lines while every function keeps its accountability.','https://toshiba-software-folio-21lvc1t.gamma.site/',[['Portfolio Control','https://evastola.github.io/Toshiba-Software-Portfolio-Excellence/']],'bars','s5'],
-[1,'Celonis','A go-to-market operating model for North America','Partner, pre-sales, and post-sales execution orchestrated with one cadence, drawing on Process Intelligence and AI operations.','https://celonis-gtm-xjld3il.gamma.site/celonis-vp-gtm',[],'orb','s5 dk'],
-[2,'Bottomline','Program control for product launches','Decision rights, risk tracking, and a governance rhythm that keep overlapping launches on time without line authority.','https://bottomline-pm-product-y95m2pk.gamma.site/',[['Program Control','https://evastola.github.io/Bottomline-program-control/']],'grid','s7'],
-[3,'NetApp','Intelligent support operations','One view of the customer, a ranked list of AI use cases, and a cadence leaders follow. Two interactives: Account CS360 and the AI Use Case Portfolio.','https://netapp-intelligent-suppo-52egpw7.gamma.site/',[['Account CS360','https://evastola.github.io/NetApp-Account-CS360/'],['AI Use Case Portfolio','https://evastola.github.io/Netapp-AI-Priority-List/']],'hub','s12 pl'],
-[4,'Everpure','Partner services that scale','Partner services run as a product portfolio: one roadmap, offers partners can sell, incentives that follow outcomes.','https://everpure-partner-svcs-pm-srkhuvr.gamma.site/',[['Partner Services','https://evastola.github.io/Everpure-Partner-Services-Product-Management/']],'gate',''],
-[4,'Pigment','Partner enablement as an operating model','Certification, readiness, co-selling, and ecosystem performance run as one partner operating model.','https://pigment-partner-enable-n6v9a0k.gamma.site/',[['Partner Enablement','https://evastola.github.io/Pigment-Partner-Enablement-Operating-Model/']],'step','dk']
+[1,'Toshiba','One operating system for a software portfolio','Intake and ranking, launch gates, and a P&L scorecard connecting five software lines while every function keeps its accountability.','https://toshiba-software-folio-21lvc1t.gamma.site/',[['Portfolio Control','https://evastola.github.io/Toshiba-Software-Portfolio-Excellence/']],'bars','Ranked demand across five lines'],
+[4,'Everpure','Partner services that scale','Partner services run as a product portfolio: one roadmap, offers partners can sell, incentives that follow outcomes.','https://everpure-partner-svcs-pm-srkhuvr.gamma.site/',[['Partner Services','https://evastola.github.io/Everpure-Partner-Services-Product-Management/']],'gate','Offers through five gates'],
+[4,'Pigment','Partner enablement as an operating model','Certification, readiness, co-selling, and ecosystem performance run as one partner operating model.','https://pigment-partner-enable-n6v9a0k.gamma.site/',[['Partner Enablement','https://evastola.github.io/Pigment-Partner-Enablement-Operating-Model/']],'step','Partner readiness, tier by tier'],
+[0,'Collibra','Making an AI control plane easy to sell','An operating rhythm for a new AI go-to-market motion: reach AI buyers, make every launch sellable on day one, and own the lifecycle as pricing moves to usage.','https://collibra-gtm-pm-402gevv.gamma.site/',[['Collibra AI Control Plane','https://evastola.github.io/Collibra-AI-Control-Plane/']],'bow','Reach, launch, own: one bowtie'],
+[2,'Bottomline','Program control for product launches','Decision rights, risk tracking, and a governance rhythm that keep overlapping launches on time without line authority.','https://bottomline-pm-product-y95m2pk.gamma.site/',[['Program Control','https://evastola.github.io/Bottomline-program-control/']],'grid','Readiness across six areas'],
+[3,'NetApp','Intelligent support operations','One view of the customer, a ranked list of AI use cases, and a cadence leaders follow. Two interactives: Account CS360 and the AI Use Case Portfolio.','https://netapp-intelligent-suppo-52egpw7.gamma.site/',[['Account CS360','https://evastola.github.io/NetApp-Account-CS360/'],['AI Use Case Portfolio','https://evastola.github.io/Netapp-AI-Priority-List/']],'hub','One account, many signals'],
+[1,'Celonis','A go-to-market operating model for North America','Partner, pre-sales, and post-sales execution orchestrated with one cadence, drawing on Process Intelligence and AI operations.','https://celonis-gtm-xjld3il.gamma.site/celonis-vp-gtm',[],'orb','One cadence, three motions']
 ];
 var RESERVED=[{n:'Decision Layer',status:'in_development'},{n:'Generative AI Spend & Governance — Interactive Prototype',lane:3,status:'in_development'},{n:'Focused Impact Engagement',status:'in_development'}];/* Rendered only when status is live and a url, description, and preview are supplied. Nothing shows while in development. */var ORIGINALS=[];/* Decision Layer and Focused Impact Engagement render only once supplied */
-var cur2=-1,ch=$('ch'),pl=$('pl');
-function chips(){var s='<button aria-pressed="'+(cur2<0)+'" data-l="-1">All</button>';LN.forEach(function(n,i){s+='<button aria-pressed="'+(cur2===i)+'" data-l="'+i+'">'+esc(n)+'</button>'});ch.innerHTML=s}
-function list(){var s='',FG=['Reach, launch, own: one bowtie','Ranked demand across five lines','One cadence, three motions','Readiness across six areas','One account, many signals','Offers through five gates','Partner readiness, tier by tier'],VC=['az','','dk','','pl','','dk'];
-P.forEach(function(p,n){if(cur2>=0&&p[0]!==cur2)return;
-s+='<article class="pj '+VC[n]+'"><div class="cov"><span class="no">N°0'+(n+1)+'</span><svg class="pt" viewBox="0 0 240 96" aria-hidden="true">'+PL[p[6]]+'</svg><span class="fig">Fig. 0'+(n+1)+' · '+FG[n]+'</span></div><div class="bd2"><div class="lane">'+esc(LN[p[0]])+'</div><h3><small>'+p[1]+'</small>'+p[2]+'</h3><p class="m">'+p[3]+'</p><div class="ac"><a class="br2" href="'+p[4]+'" target="_blank" rel="noopener">Executive brief ↗</a>';
-p[5].forEach(function(x){s+='<button class="ia" data-u="'+x[1]+'" data-t="'+x[0]+'" aria-expanded="false">▶ '+x[0]+'</button><a class="op" href="'+x[1]+'" target="_blank" rel="noopener">Open ↗</a>'});
+var cur2=1,ch=$('ch'),pl=$('pl');
+function chips(){var s='';LN.forEach(function(n,i){s+='<button aria-pressed="'+(cur2===i)+'" data-l="'+i+'">'+esc(n)+'</button>'});s+='<button aria-pressed="'+(cur2<0)+'" data-l="-1">All</button>';ch.innerHTML=s}
+function list(){var s='',items=[];P.forEach(function(p,n){if(cur2<0||p[0]===cur2)items.push([p,n])});var cnt=items.length,WD=[12,5,7,7,5,6,6],V7=['az','','dk','','pl','','dk'],V2=['','dk'];
+items.forEach(function(x,k){var p=x[0],n=x[1],az=(cnt==7&&k==0)||cnt==1,w=az?12:(cnt==7?WD[k]:6),v=az?'az':(cnt==7?V7[k]:V2[k%2]);
+s+='<article class="pj w'+w+(v?' '+v:'')+'"><div class="cov"><span class="no">N°0'+(n+1)+'</span><svg class="pt" viewBox="0 0 240 96" aria-hidden="true">'+PL[p[6]]+'</svg><span class="fig">Fig. 0'+(n+1)+' · '+p[7]+'</span></div><div class="bd2"><div class="lane">'+esc(LN[p[0]])+'</div><h3><small>'+p[1]+'</small>'+p[2]+'</h3><p class="m">'+p[3]+'</p><div class="ac"><a class="br2" href="'+p[4]+'" target="_blank" rel="noopener">Executive brief ↗</a>';
+p[5].forEach(function(y){s+='<button class="ia" data-u="'+y[1]+'" data-t="'+y[0]+'" aria-expanded="false">▶ '+y[0]+'</button><a class="op" href="'+y[1]+'" target="_blank" rel="noopener">Open ↗</a>'});
 s+='</div></div><div class="fr" hidden></div></article>'});pl.innerHTML=s}
+
 
 chips();list();
 ch.onclick=function(e){var b=e.target.closest('button');if(!b)return;cur2=+b.dataset.l;chips();list()};
@@ -717,12 +735,12 @@ document.querySelectorAll('.lgrow[data-l]').forEach(function(r){var s='';r.datas
 /* morph */
 var ms=$('ms');
 function el2(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);ms.appendChild(e);return e}
-if(ms){var MN=[['Salesforce',[500,190],[610,110],1],['Seismic',[250,80],[120,270]],['Marketo',[750,80],[860,300]],['Tableau',[190,260],[420,330]],['Copilot',[810,260],[150,90]],['Office 365',[330,335],[880,100]],['Charles River',[670,335],[340,40]],['BoardEx',[500,36],[700,320]]],NDS=[],LN2=[],BL=[];
-MN.slice(1).forEach(function(n){LN2.push(el2('line',{x1:500,y1:190,x2:n[1][0],y2:n[1][1],class:'ln'}))});
+if(ms){var MN=[['Salesforce',[300,235],[370,150],1],['Seismic',[120,90],[80,350]],['Marketo',[480,90],[500,390]],['Tableau',[90,270],[250,430]],['Copilot',[510,270],[90,110]],['Office 365',[190,410],[520,90]],['Charles River',[410,410],[210,50]],['BoardEx',[300,38],[430,300]]],NDS=[],LN2=[],BL=[];
+MN.slice(1).forEach(function(n){LN2.push(el2('line',{x1:300,y1:235,x2:n[1][0],y2:n[1][1],class:'ln'}))});
 [[1,4],[2,5],[3,6],[4,7],[5,2]].forEach(function(p){var a=MN[p[0]][2],b=MN[p[1]][2];BL.push(el2('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],class:'bl'}))});
-var NT=[['Re-keying',[260,175]],['Offline spreadsheet',[690,205]],['Which record?',[470,265]]].map(function(n){var t=el2('text',{x:n[1][0],y:n[1][1],class:'note','text-anchor':'middle'});t.textContent=n[0];return t});
-var NT2=el2('text',{x:500,y:262,class:'note','text-anchor':'middle'});NT2.textContent='One source of truth, automated workflows';
-MN.forEach(function(n){var g=el2('g',{class:'mn'}),c=chipSVG(n[0],n[3]?36:22);g.innerHTML=c.html;NDS.push(g)});
+var NT=[['Re-keying',[190,215]],['Offline spreadsheet',[400,250]],['Which record?',[290,330]]].map(function(n){var t=el2('text',{x:n[1][0],y:n[1][1],class:'note','text-anchor':'middle'});t.textContent=n[0];return t});
+var NT2=el2('text',{x:300,y:318,class:'note','text-anchor':'middle'});NT2.textContent='One source of truth';
+MN.forEach(function(n){var g=el2('g',{class:'mn'}),c=chipSVG(n[0],n[3]?46:32);g.innerHTML=c.html;NDS.push(g)});
 function msm(m){NDS.forEach(function(g,i){var p=MN[i][m?1:2];g.style.transform='translate('+p[0]+'px,'+p[1]+'px)'});LN2.forEach(function(l){l.style.opacity=m?1:0});BL.forEach(function(l){l.style.opacity=m?0:.7});NT.forEach(function(t){t.style.opacity=m?0:1});NT2.style.opacity=m?1:0;document.querySelectorAll('.mor [data-m]').forEach(function(b){b.setAttribute('aria-pressed',(+b.dataset.m)==m)})}
 msm(0);var mt=0;new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&!mt&&!red){mt=setTimeout(function(){msm(1)},1400);o.disconnect()}}).observe(ms);
 document.querySelectorAll('.mor [data-m]').forEach(function(b){b.onclick=function(){clearTimeout(mt);mt=1;msm(+b.dataset.m)}})}
@@ -755,7 +773,7 @@ nfm(0);if(red)nfT=6;
 new IntersectionObserver(function(e){nfV=e[0].isIntersecting}).observe(nf)}
 /* career orbit */
 var CAR=[
-{l:'',b:'With my father',ds:'Early foundations',t:'Foundational work alongside my father',org:'Where it started',p:['My earliest working experience was alongside my father.','<span class="ph0">[Details to come: what the work was and what it taught.]</span>']},
+{l:'',b:'Family business',ds:'Pre-2000',t:'Family Delivery &amp; Logistics Business',org:'Foundational Operations (Brawn &amp; Brains)',p:['I worked alongside my father building a dry-cleaning supply delivery and logistics business, growing it from a single product upward.','The work was hands-on across <b>purchasing, warehouse operations, order fulfillment, deliveries, billing, vendor payments, and new customer leads</b>.','I learned how the different parts of an operation connect, how to work through real-world obstacles, and the practical realities of getting work done with both my hands and my head. That execution instinct carried into my executive career.']},
 {l:'lgF',ds:'Earlier career',t:'Equity Trader',org:'Foresters Financial',p:['Foundational experience in market awareness, timing, and risk discipline, executing equity trades in a regulated investment environment. Foresters had acquired First Investors.']},
 {l:'lgB',ds:'Earlier career',t:'Wells Fargo deployment',org:'Pitney Bowes',p:['Supported an enterprise production equipment deployment: new production inserter equipment, on-site operational support, and client coordination, from site readiness through production continuity.']},
 {l:'lgP',ds:'2005 to 2015',t:'Senior Implementation Manager (AVP), Data Integrations',org:'PFS · Princeton Financial Systems, later acquired by State Street',p:['I became a subject-matter expert in PFS’s SaaS platform, directing implementations and product transitions for <b>430+ Tier 1 institutional clients</b> and serving as Product Owner for Data Integration Services: financial data pipelines, APIs, and connections to Bloomberg, FactSet, and SWIFT.','When State Street acquired Aquin, I supported <b>localizing MIG 21 for the U.S. market</b> and led the successful first U.S. client implementation, including 1940 Act Law Cards. It showed the acquired product could succeed in a new market.']},
@@ -763,7 +781,7 @@ var CAR=[
 {l:'lgS',big:1,ds:'2018 to 2020',t:'Senior Program Manager, PMO',org:'State Street · diagnosis and groundwork',p:['Salesforce adoption had stalled and leaders were weighing a move to Microsoft Dynamics. I ran a proof of concept with business-unit leaders, and the cause was not the software: manual steps across too many applications, records nobody could find, and low trust in the data. I <b>won executive support to keep Salesforce</b> as the source of truth.','I reset a stalled, outside-built configuration to out-of-the-box and rebuilt it around how teams actually work, with fewer clicks and logins. I started automating manual processes, opened account visibility while keeping confidential accounts restricted, and built VP and SVP dashboards. That <b>groundwork</b> is what the later adoption gains rested on.']},
 {l:'lgS',big:1,ds:'2020 to 2024',t:'VP (Director level), Business Ops &amp; Sales Systems Enablement',org:'State Street · scale and extend',p:['I directed global GTM platform operations for <b>1,800+ users</b> and grew the team from <b>three to ten-plus</b> across North America, EMEA, and APAC, with 24/7 support and five promotions. The firm grew about 50% over these years; that is context, not a result I claim.','Salesforce adoption kept climbing in <b>one continuous effort from about 30% to over 80%</b>, beginning in the PMO role and continuing with usage incentives measured on active use.','I made Salesforce the hub of the GTM stack, with integrations to Seismic, Marketo, and BoardEx. I chaired the business-unit leader committee that ranked every roadmap request by ROI, rebuilt lead-to-close so approvals went from days to hours, and rolled out one-click account plans and QBRs, plus Next Best Action with Microsoft Copilot.','With the Systems team, I co-developed a client portal that cut RFP and due-diligence turnaround <b>from weeks to days, with 100% on-time delivery</b>. A super-user network, self-service tools, and on-demand learning cut support cases by about 70%.','I identified and advised on about <b>$1.2M a year in technology savings</b>. Separately, about <b>$1M in OpEx savings</b> could be repurposed toward the applications and tools the field needed to work more efficiently.']},
 {l:'lgN',big:1,ds:'Sept to Dec 2025',t:'Senior Staff Program Manager',org:'Nutanix · three initiatives',p:['<b>Demand Intake.</b> I diagnosed project rescheduling, built the business case, and won SVP and Finance approval for a roughly $200K team and AI-powered scheduling. Rescheduling fell <b>from 45% to about 35% in four months</b>, recovering more than $1M in delivery capacity.','<b>Change Management Office.</b> I established the company’s first, with tiering, prioritization, and governance across five enterprise initiatives.','<b>RACI workflow.</b> I converted a 120-task Visio workflow into a gated RACI playbook showing when each team enters Professional Services delivery, built to cut customer time to value.','<b>Customer Intelligence.</b> I built Planhat dashboards for churn-risk visibility across about 800 Tier 1 accounts and worked with the Planhat team on AI-related improvements.']},
-{l:'',b:'Now',ds:'2026 to present',t:'Projects and professional development',org:'Independent work',p:['An AI spend and license dashboard prototype, market-structure tooling, and this platform.']}];
+{l:'',b:'Now',ds:'2026 to present',t:'Continued evolution: AI, technology, and digital execution',org:'Independent work, built in the open',p:['I have kept building across business operations, AI, technology, and digital execution, and I earned the <b>Securiti AI Security &amp; Governance certification (2026)</b>. The work below is independent: none of it is client work.','<b>Completed.</b> The independent interactive strategy and GTM experiences in Selected Work, a prototype dashboard that identifies AI spend and unused software licenses, and this portfolio, a working demonstration of strategy, narrative, and digital craft.','<b>In development.</b> Decision Layer, Generative AI Spend &amp; Governance, and Focused Impact Engagement, plus a Python and SQL market dashboard. I also study market structure and build tools that identify technical patterns and rank risk and reward. These are concepts and explorations, not finished products.']}];
 var orb=$('orb'),ost=$('ost'),onodes=$('onodes'),odet=$('odet'),opath=$('opath'),odots=$('odots'),ON=CAR.length,ST2=2*PI/ON,orot=0,otgt=0,oact=-1,opl=false,ohov=false,odrag=null,odw=0,oL=0,ovis=false,ONs=[],OEs=[],ODs=[],ign=false;
 function ow(i){return CAR[i].p.join(' ').replace(/<[^>]+>/g,'').split(/\s+/).length}
 function omod(x){var m=2*PI;return ((x%m)+m+PI)%m-PI}
@@ -773,9 +791,10 @@ var a=document.createElement('article');a.className='oe';a.setAttribute('aria-la
 var d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Show '+c.t.replace(/&amp;/g,'and')+', '+c.ds);d.dataset.i=i;odots.appendChild(d);ODs.push(d)});
 function opos(){var W=ost.clientWidth,H=ost.clientHeight;if(!W)return;var cx=W/2,cy=H*.46,a=W*.4,b=H*.27;ONs.forEach(function(n,i){var ph=i*ST2-orot,z=cs(ph),x=cx+a*sn(ph),y=cy+b*z,s=.56+.5*(z+1)/2;n.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px) translate(-50%,-50%) scale('+s.toFixed(3)+')';n.style.opacity=(.28+.72*(z+1)/2).toFixed(2);n.style.zIndex=Math.round(z*50+60)});
 opath.setAttribute('viewBox','0 0 '+W+' '+H);var e0=opath.firstElementChild;e0.setAttribute('cx',cx);e0.setAttribute('cy',cy);e0.setAttribute('rx',a);e0.setAttribute('ry',b)}
+function fit(){if(innerWidth<=720){odet.style.height='';return}var e=OEs[oact];if(e)odet.style.height=(e.offsetHeight+33)+'px'}
 function opg(p){$('opg').style.width=p+'%'}
 function ospl(v){opl=v;$('opp').textContent=v?'Pause':'Play';$('opp').setAttribute('aria-pressed',v);odw=0;opg(0);odet.setAttribute('aria-live',v?'off':'polite')}
-function sel(i,user){i=((i%ON)+ON)%ON;oact=i;otgt=orot+omod(i*ST2-orot);odw=0;ONs.forEach(function(n,j){n.classList.toggle('act',j==i);if(j==i)n.setAttribute('aria-current','true');else n.removeAttribute('aria-current')});OEs.forEach(function(e,j){e.classList.toggle('on',j==i)});ODs.forEach(function(d,j){d.classList.toggle('on',j==i)});$('ocnt').textContent=(i+1)+' / '+ON;if(user&&opl)ospl(false);opg(0)}
+function sel(i,user){i=((i%ON)+ON)%ON;oact=i;otgt=orot+omod(i*ST2-orot);odw=0;ONs.forEach(function(n,j){n.classList.toggle('act',j==i);if(j==i)n.setAttribute('aria-current','true');else n.removeAttribute('aria-current')});OEs.forEach(function(e,j){e.classList.toggle('on',j==i)});fit();ODs.forEach(function(d,j){d.classList.toggle('on',j==i)});$('ocnt').textContent=(i+1)+' / '+ON;if(user&&opl)ospl(false);opg(0)}
 function onx(u){sel(oact+1,u)}function opv(u){sel(oact-1,u)}
 $('onext').onclick=function(){onx(true)};$('oprev').onclick=function(){opv(true)};$('opp').onclick=function(){ospl(!opl)};
 onodes.addEventListener('click',function(e){if(ign)return;var b=e.target.closest('.onode');if(b)sel(+b.dataset.i,true)});
@@ -790,10 +809,10 @@ odet.addEventListener('pointerup',function(e){if(!sw)return;var dx=e.clientX-sw.
 orb.addEventListener('pointerenter',function(e){if(e.pointerType=='mouse')ohov=true});orb.addEventListener('pointerleave',function(){ohov=false});
 orb.addEventListener('focusin',function(){ohov=true});orb.addEventListener('focusout',function(){ohov=false});
 new IntersectionObserver(function(e){ovis=e[0].isIntersecting}).observe(orb);
-addEventListener('resize',opos);
+addEventListener('resize',function(){opos();fit()});if(document.fonts)document.fonts.ready.then(fit);
 (function f(n){var d=Math.min((n-oL)/1000,.05);oL=n;if(!odrag||!odrag.mv){var df=otgt-orot;if(Math.abs(df)>1e-4){orot=red?otgt:orot+df*(1-Math.exp(-d*5));opos()}}
 if(opl&&!ohov&&ovis&&!(odrag&&odrag.mv)){odw+=d;var dw=8+ow(oact)/5.5;opg(Math.min(100,odw/dw*100));if(odw>=dw)onx(false)}requestAnimationFrame(f)})(0);
-sel(6,false);orot=otgt;opos();if(!red&&innerWidth>720)ospl(true);else ospl(false);
+sel(6,false);orot=otgt;opos();fit();if(!red&&innerWidth>720)ospl(true);else ospl(false);
 
 /* adoption loop */
 ur=1;var jpp=$('jpp'),jrp=$('jrp'),jpl=!red,jt=0,jvis=false,jlast=0;
